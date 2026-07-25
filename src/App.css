@@ -1,0 +1,204 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+.store-container {
+  text-align: center;
+}
+
+.hero {
+  background: linear-gradient(to right, #1e3a8a, #f97316);
+  padding: 3rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin: 0.3rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem;
+}
+
+.card {
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-img {
+  width: 80%;
+  height: 100px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-content h2 {
+  color: #f97316;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.shop-btn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #fb923c;
+}
+
+.footer {
+  background-color: #1e3a8a;
+  padding: 1rem;
+  font-size: 0.9rem;
+}
+
+.category-page {
+  text-align: center;
+  padding: 2rem;
+}
+
+.category-img {
+  width: 80%;
+  max-width: 600px;
+  border-radius: 10px;
+  margin: 2rem auto;
+  display: block;
+}
+/* Hover animation for cards */
+.card {
+  background-color: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(249, 115, 22, 0.6);
+}
+
+/* Glow effect for buttons */
+.shop-btn {
+  background-color: #f97316;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-btn:hover {
+  background-color: #fb923c;
+  box-shadow: 0 0 10px rgba(251, 146, 60, 0.8);
+}
+
+.whatsapp-btn {
+  background-color: #25d366;
+  margin-left: 1rem;
+}
+
+.whatsapp-btn:hover {
+  background-color: #20b858;
+}
+
+
+/* Smooth image zoom */
+.card-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img {
+  transform: scale(1.1);
+}
+.hero h1, .hero p {
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.price {
+  font-weight: bold;
+  color: #f97316;
+  margin-top: 0.5rem;
+}
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #1e293b;
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border-radius: 5px;
+}
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.cart-link {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  background: #f97316;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.cart-link:hover {
+  background: #fb923c;
+}
+
+.cart-count {
+  background: white;
+  color: #f97316;
+  border-radius: 50%;
+  padding: 0.2rem 0.6rem;
+  margin-left: 5px;
+  font-size: 0.9rem;
+}
